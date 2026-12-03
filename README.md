@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Minellions](https://minellions.com/)
+
+A daily Minecraft 1.21+ rare-answer digging game. Answer seven timed prompts with the rarest valid mob, block, biome, item, enchantment, or redstone component to dig deeper toward Bedrock, plus Unlimited practice, Endless survival, 6 category modes, and 1v1 exact-prompt friend duels.
+
+![Minellions](https://minellions.com/og.png)
