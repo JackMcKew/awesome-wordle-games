@@ -146,3 +146,7 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Perceptle.io](https://perceptle.io/)
+
+Five daily perception and estimation tests (Count, Track, Angle, Tempo with audio, Split) scored 0–100, plus Unlimited drills, 100-HP Survival, 1v1 same-seed duels, and six zero-audio spatial-illusion games in Perceptle Lab.
