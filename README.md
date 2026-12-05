@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [MedRare Game](https://medraregame.com/)
+
+A free daily and unlimited rare-answer medical trivia game. Answer 7 clinical prompts per round — rarer valid diagnoses, drugs, and anatomy plunge deeper from Skin (10) to Atomic (150), with free past archive, 8 pure specialty modes, Clinical Pearls, and 1v1 friend duels.
+
+![MedRare Game](img/medraregame.png)
