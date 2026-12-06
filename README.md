@@ -146,3 +146,11 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Medical Krillion](https://medicalkrillion.net/)
+
+A free daily & unlimited rare-answer medical trivia game ("think zebras, not horses"): name obscure valid diagnoses, drugs, and anatomical structures across 7 daily clinical prompts, plus 315+ unlimited prompts, 10 specialty tracks (USMLE, MCAT, NCLEX, Anatomy, Dermatology), and spoiler-free 1v1 colleague duels.
+
+Frequency: Daily (+ Unlimited & Archive)
+
+![Medical Krillion](img/medicalkrillion.png)
