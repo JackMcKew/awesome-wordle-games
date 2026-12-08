@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Cliffle](https://cliffle.app/)
+
+Daily & Unlimited Top-10 risk-reward trivia game. Pick an answer as close to Rank #10 as possible without going over (#10 scores 10m; #11+ falls off the cliff).
+
+![Cliffle](img/cliffle.png)
