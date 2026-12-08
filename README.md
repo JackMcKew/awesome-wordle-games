@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Flag Fusion](https://flagfusion.io/)
+
+Free daily and unlimited vexillology puzzle where 2 or 3 sovereign country flags are fused into one layered vector banner (structure, colour palette, and heraldic emblem), with progressive hints and 1v1 friend challenges.
+
+![Flag Fusion](img/flagfusion.png)
