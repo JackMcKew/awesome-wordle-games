@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [PokeSort](https://pokesort.org/)
+
+Sort 16 Pokémon sprites into four hidden connections each day, practice 1,000 no-repeat Unlimited boards (with a Classic Gen 1–4 preset), or play the daily 6-Pokémon Chain ordering puzzle.
+
+![PokeSort](img/pokesort.png)
