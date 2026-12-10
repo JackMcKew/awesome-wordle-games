@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Cluedle.org](https://cluedle.org/)
+
+Crack 5 progressive stacking clues ("Be More Specific") with Carry-Over streaks across 120 handcrafted cases, or switch into a zero-lag 1-Word Clue association mode with 500 curated words, Weekly Boss challenges, a 60-day UTC archive, custom puzzle builder, and 1v1 friend duels.
+
+![Cluedle.org](img/cluedle.png)
