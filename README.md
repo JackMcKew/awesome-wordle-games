@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [PlayHerdict](https://playherdict.com/)
+
+Guess what most people actually answer on everyday numerical prompts instead of strict facts. Includes a 7-question Daily Herd, free 608-prompt Unlimited mode, 4 free themed packs (Dating, Money, Food Takes, Modern Life), 1v1 challenge links, and sheep meadow progression.
+
+![PlayHerdict](img/playherdict.png)
