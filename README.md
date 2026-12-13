@@ -146,3 +146,7 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [GTA6dle](https://gta6dle.app/)
+
+A daily GTA 6 crossword — the Wordle habit pointed at a crossword grid. Six interlocking clues, each one dealt as a rack of letter tiles (the letters the answer needs plus decoys) instead of a keyboard. Correct rows lock green and fill their crossings; close the grid to pull one card from a 108-card deck. Same grid for everyone at 00:00 UTC, full archive of past grids, free and account-less.
