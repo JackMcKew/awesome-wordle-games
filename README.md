@@ -146,3 +146,7 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Krillion Sports](https://krillionsports.com/)
+
+Daily and unlimited 7-question rare-answer sports trivia across 9 dedicated sport channels (NBA, NFL, Soccer, MLB, NHL, Tennis, Olympics, Basketball, and Rugby) where obscure correct answers score higher than popular picks, complete with a 350-prompt Rarity Explorer and shareable 1v1 challenge links.
