@@ -146,3 +146,11 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [GeoKrillion](https://geokrillion.com/)
+
+Name the rarest valid country across 7 timed daily geography prompts (25 seconds each) on an interactive world map to dive up to 7,000m.
+
+Frequency: Daily (plus continent-filtered Endless Mode, Archive, and 1v1 challenge links)
+
+![GeoKrillion](img/geokrillion.png)
