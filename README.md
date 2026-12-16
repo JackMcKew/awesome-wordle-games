@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [QB Dimes](https://qbdimes.com/)
+
+Read NFL coverages and beat the pass rush across 5 daily snaps, 320-play Unlimited Mode (with No-INT streaks and a 158.3 Passer Rating), Specialty Drills, and Teach Tape film replays.
+
+![QB Dimes](img/qbdimes.png)
