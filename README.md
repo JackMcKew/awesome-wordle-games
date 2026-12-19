@@ -146,3 +146,7 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+
+Decode five real Japanese tea tin labels each day — identify origin prefectures, tea types, cultivars, harvest flushes, steaming levels, and Reiwa era dates with a Wordle-style spoiler-free share grid, streaks, past daily archive, and head-to-head challenge links. Free, no sign-up.
