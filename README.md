@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [ColorMatching.io](https://colormatching.io/)
+
+Mix 9 real oil pigments with a palette knife using 38-band Kubelka-Munk physical pigment optics (yellow + blue = true green), scored with perceptual CIEDE2000 across Daily 5, 540+ Endless swatches, and 1v1 friend duels.
+
+[![ColorMatching.io](https://colormatching.io/og-image.png)](https://colormatching.io/)
