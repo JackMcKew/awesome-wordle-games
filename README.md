@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Noillirk Unlimited](https://noillirkgame.com/)
+
+Reverse-Krillion crowd-consensus trivia playable free in the browser with no sign-up. Match the crowd's most common answer across Daily (7 prompts, 25 seconds each), Unlimited Classic (2,890+ prompts across 7 categories with 400-prompt anti-repeat), 3-Balloon Endless survival (52 altitude layers), 1v1 friend challenge links, and a searchable Answers explorer.
+
+![Noillirk Unlimited](img/noillirkgame.png)
