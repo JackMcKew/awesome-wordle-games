@@ -146,3 +146,11 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Daily360.io](https://daily360.io/)
+
+Free browser-native blind-wager daily trivia game: assign single-use 10–80 point wager chips across 8 typed rounds (360 max) on a 30-second clock before seeing each clue. Includes 1,600 original fact-checked clues, Unlimited mode, a 200-day Mountain Time archive, 20 pure category channels, Optimal Wager Diff review, zero-login 1v1 friend duels, and group rooms.
+
+Frequency: Daily & Unlimited
+
+![Daily360.io](img/daily360io.png)
