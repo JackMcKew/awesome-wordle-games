@@ -146,3 +146,7 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [WordJump](https://wordjump.fun/)
+
+A free daily word ladder: change one letter at a time to climb from the start word to the end word. A new ladder every day, plus unlimited practice, a solver and printable worksheets. No account needed.
