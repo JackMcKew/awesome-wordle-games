@@ -146,3 +146,7 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Rungaroo](https://www.rungaroo.com/?utm_source=jackmckew_awesome_wordle_games&utm_medium=directory&utm_campaign=rg_b3_1229&utm_content=submission)
+
+Rungaroo is a free daily word ladder you play in the browser. Each day brings a four-letter and a five-letter ladder: change one letter at a time to get from the start word to the target, and every step must be a real word.
