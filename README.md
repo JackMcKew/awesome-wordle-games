@@ -146,3 +146,9 @@ Each day a new architectural project to guess from the images!
 A free hub of **5 daily games like Wordle** — classic Wordle, Word Hurdle (6-letter), Mini Crossword, Word Search and Anagram Solver. No sign-up, fresh puzzles every 24 hours.
 
 ![WordleLike](img/wordlelike.png)
+
+## [Movie Chat](https://moviechat.es/)
+
+Guess the daily movie by asking an AI yes/no questions. 10 questions, 3 guesses, in English and Spanish. No sign-up needed.
+
+![Movie Chat](img/moviechat.png)
